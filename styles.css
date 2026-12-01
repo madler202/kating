@@ -1,1 +1,182 @@
- 
+
+.roboto-mono-light {
+  font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.poetsen-one-regular {
+  font-family: "Poetsen One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+/* 
+.header {
+    grid-area: header;
+    padding: 1.5rem 2rem;
+} */
+
+
+.header,
+.main-content {
+    background: #B2C160;   /* header is now green, same as the panel below it */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+min-height: 100%;
+
+}
+
+/* grid container */
+.left-sidebar-grid {
+    display:grid;
+    min-height: 100dvh; 
+    background: #B2C160; 
+}
+
+
+/* general column padding */
+.left-sidebar-grid > * {
+    padding:1rem;
+}
+
+/* assign columns to grid areas */
+.left-sidebar-grid > .header {
+    grid-area:header;
+    background:#B2C160;
+}
+.left-sidebar-grid > .main-content {
+    grid-area:main-content;
+    height: 100%;
+    background:#B2C160;
+}
+.left-sidebar-grid > .left-sidebar {
+    grid-area:left-sidebar;
+    height: 100%;
+    background:#FFFBE0;
+}
+.left-sidebar-grid > .footer {
+    grid-area:footer;
+    background:#B2C160;
+}
+
+  .left-sidebar {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+    }
+
+
+
+@media (min-width:768px) {
+    .left-sidebar-grid {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: auto 1fr auto;
+        grid-template-areas:
+            'left-sidebar header header'
+            'left-sidebar main-content main-content'
+            'left-sidebar footer footer';
+    }
+}
+
+h1{
+    font-family: 'Poetsen One', sans-serif;
+    font-size: 42px;
+    font-weight: 400;
+    font-style: normal;
+}
+h2{
+    font-family: 'Poetsen One', sans-serif;
+    font-size: 72px;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.navbar ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.navbar ul li {
+  float: right;
+}
+
+ul li a {
+  display: block;
+  color: #1f1f1f;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-family: 'Roboto Mono', monospace;
+}
+
+ul li a:hover {
+  background-color: #F1A4EC;
+}
+
+
+/* ---------- pink pill buttons ---------- */
+.navbar a.match-button,
+.get-started-button {
+    display: inline-block;
+    background-color:  #F1A4EC;
+    color: #1f1f1f;
+    border: none;
+    border-radius: 40px;
+    font-family: 'Roboto Mono', monospace;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.navbar a.match-button {
+    padding: 16px 34px;
+    font-size: 20px;
+    font-weight: 700;
+}
+.navbar a.match-button:hover { text-decoration: none; filter: brightness(0.95); }
+
+.get-started-button {
+    height: 62px;
+    width: 215px;
+    font-size: 22px;
+}
+
+.get-started-button {
+    height: 40px;
+    width: 120px;
+    border-radius: 40px;
+    background-color: #F1A4EC;
+    font-family: 'Roboto Mono', sans-serif;
+    font-size: 14px;
+    border: none;
+}
+
+img.Logo.Main {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+    position: relative;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+
+.right-sidebar {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background-color: #B2C160;
+}
